@@ -1,0 +1,7 @@
+Test Case #: TC02
+Description: Check expense deduction
+Application: Account
+Step: Add expense of 2000
+Expected Result: Balance should decrease
+Pre-Requisite: Code running
+Test Data: Expense = 2000

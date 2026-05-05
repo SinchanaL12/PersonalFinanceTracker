@@ -1,0 +1,11 @@
+Test Case #: TC01
+Test Step #: 1
+Application: Transaction Entry
+Test Case: Verify income addition
+Expected Result: Balance should increase
+Pre-Requisite: Code running
+Input: Income = 5000
+Iteration: 1
+Validation: Manual
+Actual Result: Balance updated
+Defect: N

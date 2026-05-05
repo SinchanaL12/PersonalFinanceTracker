@@ -1,0 +1,6 @@
+Req ID: REQ01
+Scenario ID: TS01
+Application: Report Generator
+Condition: Generate monthly report
+Expected Result: Should display income, expense, savings
+Priority: High
